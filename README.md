@@ -1,0 +1,1 @@
+Checks the battery level of a laptop and displays the information in a terminal
